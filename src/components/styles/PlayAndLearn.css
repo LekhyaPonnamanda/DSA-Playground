@@ -1,0 +1,128 @@
+/* Play Container */
+.play-container {
+    text-align: center;
+    margin: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Title of Play and Learn */
+  .play-title {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  /* Container for the Cards */
+  .play-card-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+  }
+  
+  /* Styling for Cards */
+  .play-card {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 10px;
+  }
+  
+  /* Hover Effect for Cards */
+  .play-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Icon Styling */
+  .card-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+  
+  /* Different Colors for Each Card */
+  .stack {
+    background: #ff5733;  /* Red */
+  }
+  
+  .queue {
+    background: #3498db;  /* Blue */
+  }
+  
+  .graph {
+    background: #27ae60;  /* Green */
+  }
+  
+  .hashmap {
+    background: #f1c40f;  /* Yellow */
+  }
+  
+  .sorting {
+    background: #9b59b6;  /* Purple (for Sorting Game) */
+  }
+  
+  .linkedlist {
+    background: #e67e22;  /* Orange (for Linked List Game) */
+  }
+  
+  /* Segment Tree Game Styling */
+  .segmenttree {
+    background: #f39c12;  /* Bright Yellow */
+  }
+  
+  /* Hover Effects for Each Card */
+  .stack:hover {
+    background: #e84118;
+  }
+  
+  .queue:hover {
+    background: #2980b9;
+  }
+  
+  .graph:hover {
+    background: #218c54;
+  }
+  
+  .hashmap:hover {
+    background: #f39c12;
+  }
+  
+  .sorting:hover {
+    background: #8e44ad;  /* Darker Purple */
+  }
+  
+  .linkedlist:hover {
+    background: #d35400;  /* Darker Orange */
+  }
+  
+  /* Hover Effect for Segment Tree */
+  .segmenttree:hover {
+    background: #e67e22;  /* Darker Yellow for Segment Tree */
+  }
+  
+  /* Additional Styling for Sorting Game Icon */
+  .sorting .card-icon {
+    color: #fff;
+  }
+  
+  /* Additional Styling for Linked List Icon */
+  .linkedlist .card-icon {
+    color: #fff;
+  }
+  
+  /* Additional Styling for Segment Tree Icon */
+  .segmenttree .card-icon {
+    color: #fff;
+  }
+  

@@ -1,0 +1,107 @@
+/* Container */
+.stack-game-container {
+    text-align: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Title */
+  h1 {
+    color: #333;
+  }
+  
+  /* Controls (Input & Buttons) */
+  .controls {
+    margin-bottom: 20px;
+  }
+  
+  input {
+    padding: 8px;
+    width: 150px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+  }
+  
+  button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+    color: white;
+  }
+  
+  /* Button Colors */
+  .push-btn {
+    background-color: #4caf50; /* Green */
+  }
+  
+  .pop-btn {
+    background-color: #f44336; /* Red */
+  }
+  
+  .reset-btn {
+    background-color: #555; /* Gray */
+  }
+  
+  button:hover {
+    opacity: 0.8;
+  }
+  
+  /* Stack and Popped Elements Layout */
+  .stack-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 20px;
+  }
+  
+  /* Stack Visualization */
+  .stack-container, .popped-container {
+    width: 200px;
+    border: 2px solid #333;
+    padding: 10px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+  }
+  
+  h2 {
+    margin: 10px 0;
+  }
+  
+  /* Stack Item */
+  .stack-item {
+    width: 80%;
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin: 5px 0;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  
+  /* Popped Item */
+  .popped-item {
+    width: 80%;
+    background-color: #ff9800; /* Orange */
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin: 5px 0;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  
+  /* Empty Message */
+  .empty-message {
+    color: #999;
+    font-style: italic;
+  }
+  

@@ -1,0 +1,144 @@
+/* General styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  /* Container for the segment tree game */
+  .segment-tree-container {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 80%;
+    max-width: 900px;
+    text-align: center;
+    margin: 20px;
+    clear: both; /* Make sure it doesn't affect other elements like the navbar */
+  }
+  
+  /* Title */
+  h2 {
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+  }
+  
+  /* Array display */
+  h3 {
+    font-size: 1.2rem;
+    color: #34495e;
+    margin-bottom: 20px;
+  }
+  
+  /* Inputs for index and value */
+  input[type="number"] {
+    padding: 8px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin: 10px 5px;
+    width: 120px;
+    text-align: center;
+  }
+  
+  /* Button styles */
+  button {
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  button:hover {
+    background-color: #2980b9;
+  }
+  
+  /* Range query display */
+  .range-query input[type="number"] {
+    width: 120px;
+  }
+  
+  /* Range result display */
+  .range-result {
+    background-color: #e9f7fc;
+    padding: 15px;
+    border-radius: 4px;
+    margin-top: 20px;
+    color: #3498db;
+  }
+  
+  /* Segment Tree Visualization */
+  .segment-tree-visual {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .tree-node {
+    background-color: #ecf0f1;
+    border: 1px solid #bdc3c7;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 5px;
+    font-size: 1.2rem;
+    width: 60px;
+    text-align: center;
+    color: #2c3e50;
+  }
+  
+  @media screen and (max-width: 600px) {
+    .segment-tree-container {
+      width: 100%;
+    }
+  
+    input[type="number"] {
+      width: 100px;
+    }
+  
+    button {
+      width: 100%;
+    }
+  
+    .range-query input[type="number"] {
+      width: 100px;
+    }
+  }
+  /* SegmentTreesGame.css */
+
+/* General styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  /* Container for the segment tree game */
+  .segment-tree-container {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 80%;
+    max-width: 900px;
+    text-align: center;
+    margin: 20px;
+    clear: both; /* Make sure it doesn't affect other elements like the navbar */
+  }
+  

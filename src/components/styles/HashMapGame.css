@@ -1,0 +1,107 @@
+/* HashMapGame.css */
+.hashmap-container {
+  margin: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+input {
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #bdc3c7;
+  border-radius: 5px;
+  width: 200px;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+button:focus {
+  outline: none;
+}
+
+.hashmap-table {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.hashmap-bucket {
+  width: 120px;
+  padding: 15px;
+  background-color: #ecf0f1;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  margin: 10px;
+}
+
+.hashmap-item {
+  background-color: #1abc9c;
+  color: white;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.empty {
+  color: #bdc3c7;
+  font-style: italic;
+}
+
+strong {
+  color: #34495e;
+  font-weight: bold;
+}
+
+input::placeholder,
+button::after {
+  color: #bdc3c7;
+}
+
+p {
+  font-size: 18px;
+  text-align: center;
+  color: #34495e;
+}
+
+p, input, button {
+  transition: all 0.3s ease;
+}

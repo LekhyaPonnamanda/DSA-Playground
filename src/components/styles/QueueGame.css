@@ -1,0 +1,114 @@
+/* Container */
+.queue-game-container {
+    text-align: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
+/* Title */
+h1 {
+    color: #333;
+}
+
+/* Controls (Input & Buttons) */
+.controls {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 8px;
+    width: 150px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+    color: white;
+}
+
+/* Button Colors */
+.enqueue-btn {
+    background-color: #4caf50; /* Green */
+}
+
+.dequeue-btn {
+    background-color: #f44336; /* Red */
+}
+
+.reset-btn {
+    background-color: #555; /* Gray */
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* Queue and Dequeued Elements Layout */
+.queue-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+/* Queue Visualization */
+.queue-container, .dequeued-container {
+    width: 300px;
+    border: 2px solid #333;
+    padding: 10px;
+    min-height: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+}
+
+/* Queue Items */
+.queue-items {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+.queue-item {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Dequeued Items */
+.dequeued-items {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+.dequeued-item {
+    background-color: #ff9800; /* Orange */
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Empty Message */
+.empty-message {
+    color: #999;
+    font-style: italic;
+}
