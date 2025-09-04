@@ -1,107 +1,55 @@
-/* HashMapGame.css */
 .hashmap-container {
-  margin: 20px;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background-color: #f9f9f9;
+  max-width: 800px;
+  margin: auto;
   padding: 20px;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-}
-
-h2 {
   text-align: center;
-  color: #2c3e50;
-  font-size: 28px;
-  margin-bottom: 20px;
 }
 
 .input-section {
-  display: flex;
-  justify-content: center;
-  gap: 15px;
-  margin: 20px 0;
+  margin: 15px 0;
 }
 
-input {
-  padding: 12px;
+.input-section input {
+  margin: 5px;
+  padding: 8px;
   font-size: 16px;
-  border: 2px solid #bdc3c7;
-  border-radius: 5px;
-  width: 200px;
-  transition: border-color 0.3s ease;
 }
 
-input:focus {
-  border-color: #3498db;
-  outline: none;
-}
-
-button {
-  padding: 12px 20px;
+.input-section button {
+  padding: 8px 15px;
   font-size: 16px;
-  background-color: #3498db;
-  color: white;
-  border: none;
-  border-radius: 5px;
+  margin-left: 10px;
   cursor: pointer;
-  transition: background-color 0.3s ease;
 }
 
-button:hover {
-  background-color: #2980b9;
-}
-
-button:focus {
-  outline: none;
+.search-result {
+  font-weight: bold;
+  margin-top: 10px;
+  color: #2c3e50;
 }
 
 .hashmap-table {
-  display: flex;
-  justify-content: space-evenly;
-  margin-top: 20px;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  margin-top: 30px;
 }
 
 .hashmap-bucket {
-  width: 120px;
-  padding: 15px;
-  background-color: #ecf0f1;
-  border-radius: 10px;
-  text-align: center;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
-  margin: 10px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 8px;
+  background: #f7f9fc;
 }
 
 .hashmap-item {
-  background-color: #1abc9c;
-  color: white;
-  padding: 8px;
+  background: #ecf0f1;
   margin: 5px 0;
-  border-radius: 5px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 5px;
+  border-radius: 6px;
 }
 
 .empty {
-  color: #bdc3c7;
+  color: #999;
   font-style: italic;
-}
-
-strong {
-  color: #34495e;
-  font-weight: bold;
-}
-
-input::placeholder,
-button::after {
-  color: #bdc3c7;
-}
-
-p {
-  font-size: 18px;
-  text-align: center;
-  color: #34495e;
-}
-
-p, input, button {
-  transition: all 0.3s ease;
 }

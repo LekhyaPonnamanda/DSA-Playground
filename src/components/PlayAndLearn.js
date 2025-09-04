@@ -1,4 +1,3 @@
-import React from "react";
 import { FaBars, FaCubes, FaList, FaProjectDiagram, FaSort, FaThList, FaTree } from "react-icons/fa"; // Import icons (FaSort for Sorting, FaList for LinkedList, FaTree for Segment Tree)
 import { Link } from "react-router-dom";
 import "./styles/PlayAndLearn.css"; // Import the CSS file for styling

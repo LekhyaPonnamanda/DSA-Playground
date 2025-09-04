@@ -1,35 +1,46 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import "../styles/StackGame.css";
 
 const StackGame = () => {
   const [stack, setStack] = useState([]);
-  const [poppedItems, setPoppedItems] = useState([]); // Store popped elements
+  const [poppedItems, setPoppedItems] = useState([]); 
   const [inputValue, setInputValue] = useState("");
+  const [error, setError] = useState(""); // ✅ State for error messages
 
   // Push operation
   const handlePush = () => {
-    if (inputValue.trim() === "") return;
+    if (inputValue.trim() === "") {
+      setError("Please enter a value before pushing!"); // ✅ Show error
+      return;
+    }
     setStack([...stack, inputValue]);
-    setInputValue(""); // Clear input after pushing
+    setInputValue("");
+    setError(""); // ✅ Clear error after successful push
   };
 
   // Pop operation
   const handlePop = () => {
-    if (stack.length === 0) return;
-    const poppedElement = stack[stack.length - 1]; // Get the last element
-    setStack(stack.slice(0, -1)); // Remove the last element (LIFO)
-    setPoppedItems([poppedElement, ...poppedItems]); // Add it to popped list
+    if (stack.length === 0) {
+      setError("Cannot pop! Stack is empty."); // ✅ Show error
+      return;
+    }
+    const poppedElement = stack[stack.length - 1];
+    setStack(stack.slice(0, -1));
+    setPoppedItems([poppedElement, ...poppedItems]);
+    setError(""); // ✅ Clear error after successful pop
   };
 
   // Reset Stack
   const handleReset = () => {
     setStack([]);
-    setPoppedItems([]); // Clear popped elements as well
+    setPoppedItems([]);
+    setError(""); // ✅ Clear error
   };
 
   return (
     <div className="stack-game-container">
       <h1>Stack Game (LIFO)</h1>
+
       <div className="controls">
         <input
           type="text"
@@ -41,6 +52,9 @@ const StackGame = () => {
         <button onClick={handlePop} className="pop-btn">Pop</button>
         <button onClick={handleReset} className="reset-btn">Reset</button>
       </div>
+
+      {/* ✅ Error message */}
+      {error && <p className="error-message">{error}</p>}
 
       <div className="stack-wrapper">
         {/* Stack Container */}

@@ -1,7 +1,24 @@
+:root {
+  --navbar-height: 80px; /* adjust according to your navbar */
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f9f9f9;
-    margin: 0;
-    padding: 0;
-  }
-  
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* wrapper to push content below fixed navbar */
+.page-wrapper {
+  padding-top: var(--navbar-height);
+  padding-left: 20px;
+  padding-right: 20px;
+  box-sizing: border-box;
+}
+
+/* For headings not hidden under navbar */
+.page-wrapper h1,
+.page-wrapper h2 {
+  margin-top: 0;
+  padding-top: 10px; /* optional spacing */
+}

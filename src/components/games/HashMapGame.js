@@ -1,5 +1,5 @@
-import React, { useState } from "react";
-import "../styles/HashMapGame.css"; // Corrected import path
+import { useState } from "react";
+import "../styles/HashMapGame.css";
 
 const HashMapGame = () => {
   const [hashMap, setHashMap] = useState(Array(10).fill(null)); // Hash Table of size 10
@@ -14,29 +14,46 @@ const HashMapGame = () => {
   // Insert Key-Value Pair
   const insertKeyValue = () => {
     if (key === "" || value === "") return;
+
     const index = hashFunction(key);
     let newTable = [...hashMap];
 
-    // Handle Collision using Chaining (Linked List)
     if (!newTable[index]) {
-      newTable[index] = [{ key, value }];
+      // Create a new bucket if empty
+      newTable[index] = [{ key, values: [value] }];
     } else {
-      newTable[index].push({ key, value });
+      // Check if key already exists in the bucket
+      const existing = newTable[index].find((item) => item.key === key);
+      if (existing) {
+        existing.values.push(value); // Append value to existing key
+      } else {
+        newTable[index].push({ key, values: [value] }); // New key in same bucket
+      }
     }
 
     setHashMap(newTable);
     setKey("");
     setValue("");
+    setSearchResult(""); // Clear previous search result
   };
 
   // Search for a Key
   const searchKeyValue = () => {
+    if (searchKey === "") {
+      setSearchResult("Please enter a key to search!");
+      return;
+    }
+
     const index = hashFunction(searchKey);
     const bucket = hashMap[index];
 
     if (bucket) {
       const found = bucket.find((item) => item.key === searchKey);
-      setSearchResult(found ? `Found: ${found.value}` : "Not Found");
+      if (found) {
+        setSearchResult(`Found: [ ${found.values.join(", ")} ]`);
+      } else {
+        setSearchResult("Not Found");
+      }
     } else {
       setSearchResult("Not Found");
     }
@@ -45,9 +62,7 @@ const HashMapGame = () => {
   return (
     <div className="hashmap-container">
       <h2>HashMap Visualization Game</h2>
-
-      {/* Instructions */}
-      <p>Insert key-value pairs into the hash map and see how collisions are handled!</p>
+      <p>Insert key-value pairs into the hash map and see how collisions and multiple values are handled!</p>
 
       {/* Insert Section */}
       <div className="input-section">
@@ -75,19 +90,19 @@ const HashMapGame = () => {
           placeholder="Search Key"
         />
         <button onClick={searchKeyValue}>Search</button>
-        <p>{searchResult}</p>
+        <p className="search-result">{searchResult}</p>
       </div>
 
       {/* HashMap Table Display */}
       <div className="hashmap-table">
         {hashMap.map((bucket, index) => (
           <div key={index} className="hashmap-bucket">
-            <strong>{index}</strong> {/* Display the index */}
+            <strong>{index}</strong>
             <div className="bucket-values">
               {bucket ? (
                 bucket.map((item, idx) => (
                   <div key={idx} className="hashmap-item">
-                    <strong>Key: {item.key}</strong> - Value: {item.value}
+                    <strong>Key: {item.key}</strong> → Values: [ {item.values.join(", ")} ]
                   </div>
                 ))
               ) : (

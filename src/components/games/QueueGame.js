@@ -1,35 +1,46 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import "../styles/QueueGame.css";
 
 const QueueGame = () => {
   const [queue, setQueue] = useState([]);
-  const [dequeuedItems, setDequeuedItems] = useState([]); // Store dequeued elements
+  const [dequeuedItems, setDequeuedItems] = useState([]); 
   const [inputValue, setInputValue] = useState("");
+  const [error, setError] = useState(""); // ✅ State for error messages
 
   // Enqueue (Push) operation
   const handleEnqueue = () => {
-    if (inputValue.trim() === "") return;
+    if (inputValue.trim() === "") {
+      setError("Please enter a value before enqueueing!"); // ✅ Show error
+      return;
+    }
     setQueue([...queue, inputValue]);
-    setInputValue(""); // Clear input after enqueueing
+    setInputValue(""); // Clear input
+    setError(""); // ✅ Clear error after successful enqueue
   };
 
   // Dequeue (Pop) operation
   const handleDequeue = () => {
-    if (queue.length === 0) return;
+    if (queue.length === 0) {
+      setError("Cannot dequeue! Queue is empty."); // ✅ Show error
+      return;
+    }
     const dequeuedElement = queue[0]; // Get the front element
     setQueue(queue.slice(1)); // Remove the front element (FIFO)
     setDequeuedItems([dequeuedElement, ...dequeuedItems]); // Add to dequeued list
+    setError(""); // ✅ Clear error after successful dequeue
   };
 
   // Reset Queue
   const handleReset = () => {
     setQueue([]);
-    setDequeuedItems([]); // Clear dequeued elements as well
+    setDequeuedItems([]);
+    setError(""); // ✅ Clear error
   };
 
   return (
     <div className="queue-game-container">
       <h1>Queue Game (FIFO)</h1>
+
       <div className="controls">
         <input
           type="text"
@@ -41,6 +52,9 @@ const QueueGame = () => {
         <button onClick={handleDequeue} className="dequeue-btn">Dequeue</button>
         <button onClick={handleReset} className="reset-btn">Reset</button>
       </div>
+
+      {/* ✅ Error message */}
+      {error && <p className="error-message">{error}</p>}
 
       <div className="queue-wrapper">
         {/* Queue Container */}
